@@ -180,6 +180,12 @@ Envíos del 11 al 22 de enero de 2027; llamadas de seguimiento desde el 25 de en
 - Usa la misma sesión del correo que el resto de la app (`GET /api/stats?from=&to=`). Si el contador aún no está en el servidor, se muestra: «Aún no hay datos: el contador se activará en la web en breve», sin interrumpir el resto.
 - Abre la app instalada con conexión para recibir la actualización; no borres la app ni sus datos.
 
+## Tráfico por sitio: web, página personal y Piedra y Tiempo · versión celr-v47
+- En «📊 Tráfico de la web» hay un selector: Todas / Web CELR / Página personal / Piedra y Tiempo. La elección se recuerda en el dispositivo.
+- Cada sitio muestra sus visitas de hoy, la serie diaria, páginas, países, comunidades, ciudades, fuentes y dispositivos. Altas del boletín, clics de WhatsApp y «pueblos del ciclo» solo salen en Todas y Web CELR.
+- Los datos salen del contador propio, sin cookies ni IP (worker celr-mail v21, `GET /api/stats?site=celr|personal|piedra`). El contador de la página personal y del mapa Piedra y Tiempo se activó el 7 dic 2026; antes no hay datos. El mapa solo cuenta cuando se abre desde caminosyecosdelarioja.com/piedra-y-tiempo/ (no en las apps ni en github.io).
+- Abre la app instalada con conexión para recibir la actualización; no borres la app ni sus datos.
+
 ## Escribir correo en iPhone sin que la pantalla salte · versión celr-v46
 - Al pulsar un campo para redactar o responder, la pantalla ya no se mueve sola arriba y abajo: se ha quitado el ajuste continuo del teclado que provocaba un bucle. El tamaño de letra de 16px se mantiene para que iOS no haga zoom. El resto (lista e hilo de más nuevo a más antiguo, respuesta rápida arriba) no cambia.
 - Cierra la app del todo y vuelve a abrirla con conexión para recibir la actualización; no borres la app ni sus datos.
